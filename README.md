@@ -68,6 +68,13 @@ The CW investigation used a **1550 nm** source with an input power of approximat
 
 At short propagation distances, the output pattern remained relatively stable, whereas temporal changes in the relative intensity and position of individual lobes became increasingly visible at longer lengths.
 
+<p align="center">
+  <img src="figures/results/cw_beam_evolution.png" width="900" alt="Temporal evolution of the CW output beam for short GRIN multimode fiber lengths">
+</p>
+
+<p align="center"><b>Figure 4.1.</b> Temporal evolution of the output beam profile for 1 km, 5 km, 9 km, and 18 km GRIN multimode fiber propagation lengths.</p>
+
+
 For the longest configurations, the pronounced temporal modulation of the transverse intensity distribution became more evident:
 
 <p align="center">
