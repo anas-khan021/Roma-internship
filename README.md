@@ -1,252 +1,250 @@
-# Beam Self-Cleaning in GRIN Multimode Fibers: CW vs Pulsed Excitation
+# Spatiotemporal Beam Dynamics in Optical Fibers Under Continuous-Wave and Pulsed Excitation
 
-## Overview
+**Master's Thesis — Photonic Engineering**  
+**Mohammad Anas Khan**  
+Sapienza University of Rome / Université Jean Monnet
 
-This project investigates nonlinear propagation phenomena in graded-index multimode fibers (GRIN MMFs), with a particular focus on:
+<p align="center">
+  <img src="figures/setup/experimental_overview.png" width="850" alt="Overview of the experimental platforms used in the project">
+</p>
 
-* Dynamic modal evolution under CW excitation
-* Temporal speckle modulation
-* Beam self-cleaning (BSC)
-* Comparison between CW and pulsed laser excitation
-
-The current experimental setup uses a 1550 nm CW laser coupled into a 62.5 µm core GRIN multimode fiber. Temporal modulation patterns have been observed, motivating numerical simulations and future experiments with higher-power pulsed sources.
-
----
-
-## Current Experimental Configuration
-
-### Fiber
-
-* Type: GRIN Multimode Fiber
-* Manufacturer: Thorlabs
-* Model: G651A1a (OM4)
-* Core Diameter: 62.5 µm
-* Core Radius: 31.25 µm
-* Numerical Aperture (NA): ~0.275
-
-### CW Laser
-
-* Wavelength: 1550 nm
-* Output Power after EDFA: 21 mW
-* Power after coupling lens: ~19 mW
-* Launch Method: Free-space lens coupling
-
-### Observations
-
-The output beam exhibits:
-
-* Speckle-like modal patterns
-* Temporal fluctuations
-* Power-dependent modulation
-* Faster modulation for longer fiber lengths
-* Faster modulation at higher powers
-
-Fiber lengths investigated:
-
-* 100 m
-* 1 km
-* 5 km
-* 8 km
+<p align="center"><i>Experimental investigation of optical beam propagation in GRIN multimode and hollow-core fibers under CW and ultrashort-pulse excitation.</i></p>
 
 ---
 
-# Why Beam Self-Cleaning Is Not Observed with 20 mW CW
+## Abstract
 
-Beam self-cleaning is driven by the Kerr nonlinearity and requires strong nonlinear mode coupling.
+This work investigates the spatial and spectral evolution of optical beams propagating in graded-index multimode fibers (GRIN MMFs) and hollow-core fibers under continuous-wave and ultrashort-pulse excitation. The study combines spatial beam profiling, optical power measurements, temporal pulse characterization, spectral analysis, and spatial correlation measurements.
 
-The nonlinear phase accumulation is approximately:
+Continuous-wave experiments were performed at 1550 nm using an input power of approximately 22 mW and GRIN MMF propagation lengths ranging from 1 m to approximately 54 km. No clear beam self-cleaning was observed under the investigated CW conditions. Instead, temporal modulation of the multimode output pattern became increasingly pronounced with propagation length. Spatial correlation analysis was used to quantify the evolution of the transverse intensity distribution.
 
-φNL = γPL
+Ultrashort-pulse experiments were subsequently performed using a PHAROS laser at 1550 nm with a measured pulse duration of approximately 190 fs and an average input power of approximately 20 mW. The output evolved from a speckled pattern at 3 m to a broad flat-top distribution at 150 m and a more concentrated profile at 1 km and 8 km. Significant nonlinear spectral broadening was observed, requiring a 12 nm band-pass filter centered at 1550 nm to evaluate the spatial beam at the wavelength of interest. The filtered measurements were consistent with nonlinear beam self-cleaning at the longer propagation lengths.
 
-where:
-
-* γ = nonlinear coefficient
-* P = optical power
-* L = fiber length
-
-Although increasing fiber length increases the accumulated phase, a 20 mW CW source is generally far below the power levels used in beam self-cleaning experiments.
-
-At kilometer-scale propagation, the following effects dominate:
-
-* Random mode coupling
-* Polarization scrambling
-* Temperature fluctuations
-* Mechanical perturbations
-* Dynamic modal interference
-
-As a result, the observed phenomenon is more consistent with:
-
-* Dynamic speckle evolution
-* Modal noise
-* Time-varying modal interference
-
-rather than Kerr beam self-cleaning.
+Finally, a Spark ultrashort-pulse laser operating near 1030 nm was used to investigate a double-clad hypocycloid core-contour Kagome hollow-core photonic crystal fiber. Near-field and power-dependent spectral measurements revealed a clear dependence of the output spectrum on the launched optical power.
 
 ---
 
-# Typical Beam Self-Cleaning Conditions
+## Research Overview
 
-Most published beam self-cleaning experiments use:
+The experimental work consisted of three complementary investigations:
 
-| Parameter      | Typical Value |
-| -------------- | ------------- |
-| Wavelength     | 1030–1064 nm  |
-| Fiber Length   | 1–50 m        |
-| Pulse Duration | ps–ns         |
-| Peak Power     | kW–100 kW     |
-| Fiber Type     | GRIN MMF      |
+1. **Continuous-wave propagation in GRIN multimode fiber** — investigation of temporal beam modulation and spatial correlation over propagation lengths from 1 m to approximately 54 km.
+2. **Ultrashort-pulse propagation in GRIN multimode fiber** — investigation of nonlinear beam evolution, spectral broadening, and beam self-cleaning using the PHAROS laser at 1550 nm.
+3. **Ultrashort-pulse propagation in hollow-core fiber** — characterization of near-field output and power-dependent spectral response using the Spark laser near 1030 nm.
 
-Under these conditions:
+### Experimental platforms
 
-* Higher-order modes transfer energy to lower-order modes.
-* The output beam develops a bright central lobe.
-* Speckle contrast decreases.
-* Beam quality improves.
+<p align="center">
+  <img src="figures/setup/cw_setup.png" width="800" alt="CW GRIN multimode fiber experimental setup">
+</p>
 
----
+<p align="center"><b>Figure 3.2.</b> Experimental setup for continuous-wave propagation measurements in GRIN multimode fiber.</p>
 
-# Future Work: Pulsed Excitation
+<p align="center">
+  <img src="figures/setup/pharos_setup.png" width="850" alt="PHAROS GRIN multimode fiber experimental setup">
+</p>
 
-## Planned Laser Source
+<p align="center"><b>Figure 3.3.</b> Experimental setup used for nonlinear propagation measurements in GRIN multimode fiber using the PHAROS laser.</p>
 
-Pharos Laser
+<p align="center">
+  <img src="figures/setup/hcf_setup.png" width="800" alt="Hollow-core fiber experimental setup">
+</p>
 
-Assumed parameters:
-
-* Wavelength: 1030 nm (user adjustable)
-* Pulse Duration: 12 ps
-* Repetition Rate: 32 MHz
-
-Future simulations may also explore:
-
-* 1330 nm operation
-* Variable pulse duration
-* Variable repetition rate
-* Variable average power
+<p align="center"><b>Figure 3.4.</b> Experimental setup used for hollow-core fiber characterization using the Spark ultrashort-pulse laser.</p>
 
 ---
 
-# Why Pulsed Lasers Are Better for Beam Self-Cleaning
+# 1. Continuous-Wave Propagation in GRIN Multimode Fiber
 
-The important parameter is peak power:
+The CW investigation used a **1550 nm** source with an input power of approximately **22 mW**. Propagation lengths from **1 m to approximately 54 km** were investigated.
 
-Ppeak = Epulse / τpulse
+### Spatial and temporal beam evolution
 
-Example:
+<p align="center">
+  <img src="figures/results/cw_beam_evolution.png" width="900" alt="Temporal evolution of the CW output beam for selected GRIN multimode fiber lengths">
+</p>
 
-* Pulse Energy = 1 µJ
-* Pulse Duration = 10 ps
+<p align="center"><b>Figure 4.1.</b> Temporal evolution of the output beam profile for selected GRIN multimode fiber propagation lengths.</p>
 
-Results in:
+At short propagation distances, the output pattern remained relatively stable, whereas temporal changes in the relative intensity and position of individual lobes became increasingly visible at longer lengths.
 
-Ppeak = 100 kW
+For the longest configurations, the pronounced temporal modulation of the transverse intensity distribution became more evident:
 
-This is many orders of magnitude larger than a 20 mW CW source and can drive strong Kerr nonlinear interactions.
+<p align="center">
+  <img src="figures/results/cw_long_beam_evolution.png" width="900" alt="Temporal evolution of the output beam for long GRIN multimode fiber configurations">
+</p>
 
----
+<p align="center"><b>Figure 4.2.</b> Temporal evolution of the output beam profile for selected long GRIN multimode fiber propagation lengths.</p>
 
-# Recommended Research Directions
+### Spatial correlation analysis
 
-## 1. CW Modal Dynamics
+A two-dimensional spatial correlation was calculated using MATLAB `corr2` to quantify the temporal evolution of the output beam relative to the initial pattern.
 
-Investigate:
+<p align="center">
+  <img src="figures/results/temporal_correlation.png" width="900" alt="Temporal correlation of the CW output beam">
+</p>
 
-* Temporal speckle evolution
-* Power dependence
-* Polarization dependence
-* Fiber-length dependence
-* Modal decorrelation time
+<p align="center"><b>Figure 4.4.</b> Temporal correlation coefficient between the initial output beam profile and subsequent frames during the CW measurements.</p>
 
-Metrics:
-
-* Speckle contrast
-* Frame-to-frame correlation
-* Correlation decay time
+**Main CW result:** no clear and persistent transition towards a stable self-cleaned beam was observed under the available CW excitation conditions. Instead, the output showed increasingly pronounced temporal modal modulation with propagation length.
 
 ---
 
-## 2. Pulsed Beam Self-Cleaning
+# 2. Ultrashort-Pulse Propagation in GRIN Multimode Fiber
 
-Investigate:
+The nonlinear GRIN MMF measurements used a **PHAROS laser at 1550 nm** with a measured pulse duration of approximately **190 fs**. The average input power was reduced to approximately **20 mW** immediately before the fiber.
 
-* Beam self-cleaning threshold
-* Nonlinear mode coupling
-* Kerr dynamics
-* Beam quality evolution
+### PHAROS laser characterization
 
-Metrics:
+<p align="center">
+  <img src="figures/results/pharos_characterization.png" width="900" alt="PHAROS autocorrelation and optical spectrum measurements">
+</p>
 
-* Central-lobe power fraction
-* Beam radius
-* Effective mode number
-* M² beam quality factor
-* Speckle contrast
+<p align="center"><b>Figure 4.5.</b> Autocorrelation measurement and OSA trace of the PHAROS pulse at 1550 nm.</p>
 
----
+The experiments were performed for fiber lengths of **3 m, 150 m, 1 km, and 8 km**.
 
-# Simulation Goals
+### Beam evolution with propagation length
 
-## CW Simulation
+#### 3 m
 
-Features:
+<p align="center">
+  <img src="figures/results/pharos_3m.png" width="800" alt="PHAROS output after 3 m of GRIN multimode fiber">
+</p>
 
-* Multimode propagation
-* Random mode coupling
-* Environmental perturbations
-* Weak Kerr effects
-* Near-field intensity
-* Far-field intensity
-* Temporal evolution videos
-* Correlation analysis
+<p align="center"><b>Figure 4.7.</b> Output beam profile after 3 m of GRIN multimode fiber under PHAROS pulsed excitation.</p>
 
-Fiber Length Range:
+The 3 m output exhibits a strongly speckled pattern characteristic of multimode interference.
 
-1 m → 50 km
+#### 150 m
 
----
+<p align="center">
+  <img src="figures/results/pharos_150m.png" width="900" alt="PHAROS output after 150 m of GRIN multimode fiber with and without spectral filtering">
+</p>
 
-## Pulsed Simulation (GMMNLSE)
+<p align="center"><b>Figure 4.8.</b> Output beam profiles and spectral measurements after 150 m of GRIN multimode fiber, before and after a 12 nm band-pass filter centered at 1550 nm.</p>
 
-Features:
+At 150 m, the output evolved into a broad flat-top or sun-like distribution. Simultaneous spectral broadening was observed, motivating the use of a narrow band-pass filter for wavelength-specific spatial evaluation.
 
-* Kerr nonlinearity
-* Self-phase modulation (SPM)
-* Cross-phase modulation (XPM)
-* Intermodal coupling
-* Dispersion
-* Raman effects (optional)
-* Beam self-cleaning dynamics
+#### 1 km
 
-Fiber Length Range:
+<p align="center">
+  <img src="figures/results/pharos_1km.png" width="900" alt="PHAROS output and spectrum after 1 km of GRIN multimode fiber">
+</p>
 
-1 m → 50 km
+<p align="center"><b>Figure 4.9.</b> Beam and spectral measurements after 1 km of GRIN multimode fiber, without and with the 12 nm band-pass filter centered at 1550 nm.</p>
 
-Outputs:
+The unfiltered output showed a pronounced central concentration. After spectral filtering, the spatial profile around 1550 nm could be evaluated more reliably by reducing contributions from spectrally broadened components.
 
-* Near-field beam profile
-* Far-field beam profile
-* Beam evolution vs distance
-* GIF/MP4 videos
-* M² analysis
-* Self-cleaning metrics
+#### 8 km
+
+<p align="center">
+  <img src="figures/results/pharos_8km.png" width="900" alt="PHAROS output and spectrum after 8 km of GRIN multimode fiber">
+</p>
+
+<p align="center"><b>Figure 4.10.</b> Beam and spectral measurements after 8 km of GRIN multimode fiber, without and with the 12 nm band-pass filter centered at 1550 nm.</p>
+
+The 8 km measurement showed a similarly concentrated output together with significant nonlinear spectral broadening. The persistence of the concentrated spatial profile after spectral filtering provides stronger evidence that the observed beam evolution is associated with nonlinear spatial mode dynamics rather than solely with broadband spectral output.
+
+**Main pulsed result:** compared with the CW experiment, ultrashort-pulse excitation produced substantially stronger nonlinear spatial and spectral evolution, consistent with nonlinear beam self-cleaning at the longer GRIN MMF propagation lengths.
 
 ---
 
-# Conclusion
+# 3. Hollow-Core Fiber Measurements
 
-With the current 1550 nm CW laser (~20 mW), classical Kerr beam self-cleaning is not expected, even when increasing fiber length to several kilometers.
+The final part of the project investigated a **double-clad hypocycloid core-contour Kagome hollow-core photonic crystal fiber** using a Spark ultrashort-pulse laser operating near **1030 nm**.
 
-The observed dynamics are more likely caused by:
+The HCF work included laser characterization, near-field imaging, and power-dependent spectral measurements.
 
-* Modal interference
-* Random mode coupling
-* Polarization evolution
-* Environmental perturbations
+### Power-dependent spectral response
 
-To observe beam self-cleaning reliably, a higher-power pulsed source such as a Pharos laser is the preferred approach.
+<p align="center">
+  <img src="figures/results/hcf_spectra.png" width="850" alt="Power-dependent hollow-core fiber output spectra">
+</p>
 
-The project therefore naturally divides into two complementary studies:
+<p align="center"><b>Figure 4.13.</b> Output spectra from the hollow-core fiber for input powers of 20 mW and 100 mW.</p>
 
-1. **Long-fiber CW modal dynamics**
-2. **Pulsed nonlinear beam self-cleaning**
+The measurements demonstrate a clear dependence of the output spectral response on the launched optical power, with substantially broader spectral emission at higher input power.
 
+---
+
+# Main Results at a Glance
+
+| Excitation | Fiber platform | Main observation |
+|---|---|---|
+| Continuous-wave | GRIN MMF | Increasing temporal modulation of the multimode output pattern |
+| Ultrashort-pulse | GRIN MMF | Nonlinear spatial evolution, spectral broadening, and beam self-cleaning at longer lengths |
+| Ultrashort-pulse | Hollow-core fiber | Power-dependent spectral evolution |
+
+---
+
+# Numerical Modelling
+
+The thesis also discusses multimode propagation using the **generalized multimode nonlinear Schrödinger equation (GMMNLSE)** as a framework for describing the coupled evolution of spatial modes, dispersion, and nonlinear interactions.
+
+The numerical modelling complements the experimental investigation by providing a theoretical framework for interpreting spatiotemporal beam dynamics in multimode propagation.
+
+---
+
+# Measurement and Analysis Methods
+
+- Beam-profile imaging with infrared-sensitive cameras
+- Optical power measurements
+- Intensity autocorrelation for pulse characterization
+- Optical spectrum analyzer (OSA) measurements
+- 12 nm band-pass spectral filtering around 1550 nm
+- Two-dimensional spatial correlation analysis using MATLAB `corr2`
+- Image normalization and visualization
+- Multimode propagation modelling using GMMNLSE
+
+---
+
+# Repository Structure
+
+```text
+.
+├── README.md
+├── thesis/
+│   └── Thesis.pdf
+└── figures/
+    ├── setup/
+    │   ├── experimental_overview.png
+    │   ├── cw_setup.png
+    │   ├── pharos_setup.png
+    │   └── hcf_setup.png
+    └── results/
+        ├── cw_beam_evolution.png
+        ├── cw_long_beam_evolution.png
+        ├── temporal_correlation.png
+        ├── pharos_characterization.png
+        ├── pharos_3m.png
+        ├── pharos_150m.png
+        ├── pharos_1km.png
+        ├── pharos_8km.png
+        └── hcf_spectra.png
+```
+
+---
+
+# Full Thesis
+
+The complete 29-page thesis is available here:
+
+**[Download the full thesis](thesis/Thesis.pdf)**
+
+---
+
+# Author
+
+**Mohammad Anas Khan**  
+M1 Photonic Engineering  
+Sapienza University of Rome / Université Jean Monnet
+
+**Supervisor:** Prof. Stefan Wabnitz  
+**Co-Supervisor:** Dr. Vittorio Cecconi
+
+---
+
+## Keywords
+
+`Optical Fibers` · `Spatiotemporal Dynamics` · `GRIN MMF` · `Hollow-Core Fiber` · `Beam Self-Cleaning` · `Modal Noise` · `Spatial Correlation` · `Nonlinear Optics` · `Ultrashort Pulses` · `Spectral Broadening` · `GMMNLSE`
