@@ -267,7 +267,7 @@ The complete 29-page thesis is available here:
 # Author
 
 **Mohammad Anas Khan**  
-M1 Photonic Engineering  
+MS Photonic Engineering  
 Sapienza University of Rome / Université Jean Monnet
 
 **Supervisor:** Prof. Stefan Wabnitz  
